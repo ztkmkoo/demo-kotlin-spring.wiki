@@ -2,19 +2,17 @@
 
 Show how to login to server
 
-## API
-
-### User Login status
+## User Login status
 ----
 Returns user current login status as json
 
-#### **URL**
+#### URL
 /api/v1.0/user/status
 
-#### **Method:**
+#### Method
 `GET`
 
-#### **URL Params**
+#### URL Params
 **Required:**
  
 `id=[integer]`
