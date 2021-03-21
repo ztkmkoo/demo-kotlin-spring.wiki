@@ -5,5 +5,16 @@ Show how to login to server
 ## API
 
 ### User Login status
+----
+Returns user current login status as json
 
-GET /api/v1.0/users/{user-id}/devices/{devices-id}/status
+#### **URL**
+/api/v1.0/user/status
+
+#### **Method:**
+`GET`
+
+#### **URL Params**
+**Required:**
+ 
+`id=[integer]`
