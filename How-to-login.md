@@ -13,6 +13,5 @@ Returns user current login status as json
 `GET`
 
 #### URL Params
-**Required:**
- 
-`id=[integer]`
+- Required:
+  - `id=[integer]`
