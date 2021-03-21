@@ -14,4 +14,5 @@ Returns user current login status as json
 
 #### URL Params
 - Required:
-  - `id=[integer]`
+  - `cellphone=[string]`
+  - `device-id=[string]`
