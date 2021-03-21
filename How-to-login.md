@@ -3,16 +3,15 @@
 Show how to login to server
 
 ## User Login status
-----
 Returns user current login status as json
 
-#### URL
+### URL
 /api/v1.0/user/status
 
-#### Method
+### Method
 `GET`
 
-#### URL Params
+### URL Params
 - Required:
   - `cellphone=[string]`
   - `device-id=[string]`
